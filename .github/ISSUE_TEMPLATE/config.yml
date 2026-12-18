@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+# Default for ExtraTunnel repositories that don't have their own issue templates.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (privately)
+    url: https://github.com/extratunnel/.github/blob/main/SECURITY.md
+    about: Please don't open a public issue. Report it privately through the repository's Security tab, or email someet@extratunnel.ai.
+  - name: Questions and ideas
+    url: https://github.com/extratunnel/desktop/discussions
+    about: Ask how something works, or share an idea before writing it up as a feature request.
+  - name: Commercial licence and enterprise questions
+    url: https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=issues&utm_campaign=dotgithub
+    about: Licensing, support plans and deployments. Or email someet@extratunnel.ai.
