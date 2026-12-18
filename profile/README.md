@@ -1,48 +1,79 @@
-<!--
-  ExtraTunnel. Every image on this page is drawn by code in the language of extratunnel.ai:
-  real values in orange, placeholders in blue, the seal in green, the logo's brackets.
--->
+<!-- readme:hero -->
+<p align="center">
+<a href="https://extratunnel.ai/?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/hero.svg"><img alt="ExtraTunnel: your devices, checked; your AI, sealed. Free AGPL apps for Android and Mac, a browser extension, a Cloud API you can self-host, and an open benchmark." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/hero.svg" width="100%"></picture></a>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/hero.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/hero.svg" width="100%" alt="The privacy layer for AI coding agents. Customer data stays on the laptop; every request is signed. On the right, the ExtraTunnel tunnel: real values in orange stream into a green seal frame and leave as blue placeholders."></picture>
+<p align="center"><b>Security for your phone and computer, and privacy for the AI you use.</b><br>
+Scam calls, phishing texts and bad links are checked on the device. Private details are sealed before they reach an AI tool.</p>
 
-**Use Claude Code, Codex, Cursor and Copilot on code full of customer data.** ExtraTunnel seals it on the laptop before any request leaves, puts the real values back in the answer, and signs a receipt for every request.
-
-<p align="center"><a href="https://extratunnel.ai/get-started"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-start.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-start.svg" height="48" alt="Get started"></picture></a><a href="https://extratunnel.ai/get-started#backtest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-backtest.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-backtest.svg" height="48" alt="Book a back-test"></picture></a><a href="https://extratunnel.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-site.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-site.svg" height="48" alt="extratunnel.ai"></picture></a></p>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-how.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-how.svg" width="100%" alt="How it works. The question leaves. The details stay."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/seal.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/seal.svg" width="100%" alt="One request, sealed. In Claude Code, a prompt to remind Marcus Reyes about a $124,500 balance on account 5010 0234 5678, due March 5, becomes ⟦NAME_1⟧ ⟦NAME_2⟧, ⟦AMT_1⟧, ⟦ID_1⟧ and ⟦DATE_1⟧ before it leaves the laptop. Beside it, a receipt prints: 4 values sealed, 0 left the laptop, signed."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/steps.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/steps.svg" width="100%" alt="01 Seal: names, accounts, keys and amounts become placeholders before a request leaves the laptop. 02 Compute at home: the model writes the formula and the laptop does the sum on the real values. 03 Prove: a second, simpler program checks every request and signs a receipt, counts and hashes, never text."></picture>
+<p align="center">
+<a href="https://extratunnel.ai/download?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-download.svg"><img alt="Download" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-download.svg" height="44"></picture></a>
+<a href="https://github.com/extratunnel/shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-star.svg"><img alt="Star on GitHub" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-star.svg" height="44"></picture></a>
+<a href="https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-companies.svg"><img alt="For companies" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-companies.svg" height="44"></picture></a>
+</p>
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-proof.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-proof.svg" width="100%" alt="For security teams. Proof you can check, not a promise."></picture>
+<!-- readme:h:make -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-make.svg"><img alt="What we make: five projects, one idea." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-make.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/pipeline.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/pipeline.svg" width="100%" alt="One request, end to end. Characters flow round a loop: a request from Claude Code with a customer's name leaves the agent in orange, the green seal on the laptop turns it into a blue stand-in, the AI provider sees stand-ins only, and the real value is restored on the way back. Below, signed receipts: 2 sealed, 0 left; 1 sealed, 0 left; 3 sealed, 0 left."></picture>
-
-Every request takes the same path. It is sealed and checked on the laptop, the model sees only stand-ins, the real values come back on the way home, and a signed receipt is written for each one.
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-true.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-true.svg" width="100%" alt="By design. True on every request."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/numbers.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/numbers.svg" width="100%" alt="True on every request. 0 bytes of code or customer data reach our servers. 100% of agent requests are sealed and checked before they leave. 1 signed receipt for every request, chained to the last. $0 AI bill from us: you keep the AI plan you already pay for."></picture>
+<p>
+<a href="https://github.com/extratunnel/shield-android"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/card-shield-android.svg"><img alt="Shield for Android: Calls, texts, links, DNS shield, leaked passwords and an AI tab. Checked on the phone." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/card-shield-android.svg" width="49%"></picture></a> <a href="https://github.com/extratunnel/desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/card-desktop.svg"><img alt="Shield for Mac: The same checks on the Mac, plus an AI shield that seals prompts before AI tools." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/card-desktop.svg" width="49%"></picture></a>
+<a href="https://github.com/extratunnel/browser-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/card-browser-extension.svg"><img alt="Browser extension: Seals names, emails, cards and IDs in ChatGPT, Claude and Gemini before you send." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/card-browser-extension.svg" width="49%"></picture></a> <a href="https://github.com/extratunnel/cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/card-cloud.svg"><img alt="ExtraTunnel Cloud: Seal private data before AI sees it. Hosted plans, or self-host on Cloudflare." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/card-cloud.svg" width="49%"></picture></a>
+<a href="https://github.com/extratunnel/bench"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/card-bench.svg"><img alt="bench: How much private data gets through? Nine tools, the same documents, our misses too." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/card-bench.svg" width="49%"></picture></a> <a href="https://extratunnel.ai/shield?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/card-next.svg"><img alt="On the way: an iPhone app (planned), Shield for Windows (in testing) and the ExtraTunnel Key hardware (in design)." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/card-next.svg" width="49%"></picture></a>
+</p>
 
 <br>
 
-<a href="https://extratunnel.ai/vault"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/vault.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/vault.svg" width="100%" alt="Vault, in design and built to order: the ExtraTunnel Key, open, its display reading Tunnel on. The chip in every laptop signs each receipt; any two of three Keys approve a change; a Box in your building keeps the record."></picture></a>
+<!-- readme:h:how -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-how.svg"><img alt="How it works: the checks stay close, the details stay put." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-how.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/how.svg"><img alt="1. Checked on the device: calls, texts, links, apps, networks and settings. 2. Sealed before it leaves: names, emails, card numbers and IDs become stand-ins before a prompt reaches an AI tool. 3. Shown, not hidden: receipts and insights record counts and types, not the values." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/how.svg" width="100%"></picture>
+
+<br><br>
+
+<!-- readme:h:leaves -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-leaves.svg"><img alt="What leaves your device: short, specific, and written down." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-leaves.svg" width="100%"></picture>
+
+Most checks run on the device, and you can use the apps without an account. This is the short version:
+
+| What leaves | When |
+| --- | --- |
+| An unknown caller's number | Only if you turn on caller lookup on Android. It is off by default. |
+| Your IP address | When the app fetches blocklist updates (about every 12 hours) or you run a network check. |
+| 5 of the 40 characters of a password's SHA-1 hash | When you check a password, sent to Have I Been Pwned. The password stays on the device. |
+| Sign-in details, your device list and check results | Only if you sign in. Sign-in is optional. |
+| A prompt, with stand-ins in place of private details | When you send it to an AI tool with the AI shield or the extension on. |
+
+The full list, with every server name: [extratunnel.ai/legal/privacy](https://extratunnel.ai/legal/privacy?utm_source=github&utm_medium=profile&utm_campaign=org). We do not sell this data or use it for advertising.
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-start.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-start.svg" width="100%" alt="Start. Bring us your hardest repo."></picture>
+<!-- readme:h:companies -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-companies.svg"><img alt="For companies: use it at work, with a licence that fits." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-companies.svg" width="100%"></picture>
 
-**Engineers** start free, with every agent, set up with our team on a call. **Security teams** start with a paid back-test on 500 of their own files, offline, against a pass mark they set first.
+- **Commercial licence.** For teams that can't meet the AGPL: closed-source products, hosted services that don't publish their changes, or a policy against AGPL code. See [COMMERCIAL-LICENSE.md](https://github.com/extratunnel/shield-android/blob/main/COMMERCIAL-LICENSE.md).
+- **ExtraTunnel Cloud.** The hosted API, console and encrypted vaults, so you don't run it yourself. [Plans](https://extratunnel.ai/pricing?utm_source=github&utm_medium=profile&utm_campaign=org).
+- **Pilots and back-tests.** Bring 50 redacted or synthetic documents. We run every tool from [bench](https://github.com/extratunnel/bench) on them, live, and you keep the numbers.
+- **Support and rollout.** Managed policy for company devices, reports and receipts across a team, and a contract and invoice.
 
-<p align="center"><a href="https://extratunnel.ai/get-started"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-start.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-start.svg" height="48" alt="Get started"></picture></a><a href="https://extratunnel.ai/get-started#backtest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-backtest.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-backtest.svg" height="48" alt="Book a back-test"></picture></a><a href="https://extratunnel.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-site.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-site.svg" height="48" alt="extratunnel.ai"></picture></a></p>
+<!-- readme:cta -->
+<p>
+<a href="https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-talk.svg"><img alt="Talk to us" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-talk.svg" height="44"></picture></a>
+<a href="https://extratunnel.ai/pricing?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-pricing.svg"><img alt="Cloud plans" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-pricing.svg" height="44"></picture></a>
+</p>
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/footer.svg"><img src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/footer.svg" width="100%" alt="ExtraTunnel, ending in a blinking orange square. The privacy layer for AI coding agents."></picture>
+<!-- readme:h:open-source -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-open-source.svg"><img alt="Open source, honestly: AGPL-3.0, a CLA, and our name." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-open-source.svg" width="100%"></picture>
+
+- **Licence.** The apps, the extension, Cloud and bench are [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Docs and benchmark data are CC BY 4.0. Free for any use that follows the licence, at home or at work.
+- **CLA.** Pull requests need a one-time [contributor licence agreement](https://github.com/extratunnel/shield-android/blob/main/CLA.md): you keep your copyright, and we can also offer the code under a commercial licence.
+- **Trademarks.** The code is yours to fork; the ExtraTunnel name and logo are not. Forks need their own name. See [TRADEMARKS.md](https://github.com/extratunnel/shield-android/blob/main/TRADEMARKS.md).
+- **Security.** Report a vulnerability privately, as [SECURITY.md](https://github.com/extratunnel/.github/blob/main/SECURITY.md) explains, not in a public issue.
+
+<br>
+
+<!-- readme:footer -->
+<a href="https://extratunnel.ai/?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/footer.svg"><img alt="ExtraTunnel. Your devices, checked. Your AI, sealed. extratunnel.ai" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/footer.svg" width="100%"></picture></a>
