@@ -6,7 +6,7 @@
 <h3 align="center">Stop scams on every device. Let your team use AI without leaking customer data.</h3>
 
 <p align="center">Scam calls, phishing texts, bad links and unsafe Wi-Fi are checked on the device.<br>
-Names, emails, cards and IDs are sealed before a prompt reaches ChatGPT, Claude, Gemini or Cursor, with a signed receipt for every request.</p>
+Names, emails, cards and IDs are sealed before a prompt reaches ChatGPT, Claude, Gemini or Claude Code, with a signed receipt for every request.</p>
 
 <p align="center">
 <a href="https://extratunnel.ai/download?utm_source=github&utm_medium=profile&utm_campaign=org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/btn-download.svg"><img alt="Download" src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/btn-download.svg" height="44"></picture></a>
@@ -21,7 +21,7 @@ Names, emails, cards and IDs are sealed before a prompt reaches ChatGPT, Claude,
 <!-- readme:h:why -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/h-why.svg"><img alt="Why teams use it: less risk, without slowing anyone down." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/h-why.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/why.svg"><img alt="Why teams use ExtraTunnel. Fewer scams get through: Calls, texts, links and Wi-Fi are checked on the device, before money or a password moves. AI at work, without the leak: Staff keep using ChatGPT, Claude and Cursor. Customer names, cards and IDs stay on their machine. Proof when someone asks: Signed receipts and law-by-law readiness give security, legal and auditors something to check." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/why.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/why.svg"><img alt="Why teams use ExtraTunnel. Fewer scams get through: Calls, texts, links and Wi-Fi are checked on the device, before money or a password moves. AI at work, without the leak: Staff keep using ChatGPT, Claude and Claude Code. Customer names, cards and IDs stay on their machine. Proof when someone asks: Signed receipts and law-by-law readiness give security, legal and auditors something to check." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/why.svg" width="100%"></picture>
 
 Security tools that people switch off don't protect anyone. ExtraTunnel works where people already are: the phone in their pocket, the laptop they code on, and the AI tools they already use. Nothing to retrain, no new chat app to adopt.
 
@@ -66,7 +66,7 @@ Security tools that people switch off don't protect anyone. ExtraTunnel works wh
 <br>
 
 <!-- readme:f:mac -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/f-mac.svg"><img alt="Shield for Mac, Windows in testing. Every check for the computer, in one window. Apps, network, settings, leaked passwords and the AI shield on the Mac, with one score and one &quot;fix next&quot; list. Security score with the next fix first. AI shield seals prompts to Claude Code, Cursor and the web apps. Signed receipts for every sealed request. Free, Apple silicon. Sample data." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/f-mac.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/dark/f-mac.svg"><img alt="Shield for Mac, Windows in testing. Every check for the computer, in one window. Apps, network, settings, leaked passwords and the AI shield on the Mac, with one score and one &quot;fix next&quot; list. Security score with the next fix first. AI shield seals prompts from Claude Code, Codex and aider. Signed receipts for every sealed request. Free, Apple silicon. Sample data." src="https://raw.githubusercontent.com/extratunnel/.github/main/profile/assets/light/f-mac.svg" width="100%"></picture>
 
 <p align="right"><a href="https://extratunnel.ai/download?utm_source=github&utm_medium=profile&utm_campaign=org"><b>Download for Mac →</b></a> &nbsp;·&nbsp; <a href="https://github.com/extratunnel/desktop">Shield for Mac on GitHub</a></p>
 
